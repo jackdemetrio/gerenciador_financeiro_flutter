@@ -1,17 +1,46 @@
-# gerenciador_financeiro
+# Gerenciador Financeiro
 
-A new Flutter project.
+## Sobre o projeto
 
-## Getting Started
+Aplicativo desenvolvido para auxiliar no controle das finanças pessoais, permitindo o registro de receitas e despesas de maneira simples e organizada.
 
-This project is a starting point for a Flutter application.
+## Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- Cadastro de receitas e despesas.
+- Listagem de movimentações.
+- Edição de movimentações.
+- Exclusão de movimentações.
+- Organização por categorias.
+- Controle do saldo financeiro.
+- Armazenamento local dos dados.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tecnologias utilizadas
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- SQLite
+- Sqflite
+- Android Studio
+
+## Como executar
+
+1. Clone o repositório.
+2. Abra o projeto no Android Studio.
+3. Execute `flutter pub get`.
+4. Execute `flutter run`.
+
+## Gerar APK
+
+Execute o comando `flutter build apk --release`.
+
+## Banco de dados
+
+O aplicativo utiliza SQLite para armazenar as movimentações financeiras diretamente no dispositivo, permitindo o funcionamento offline.
+
+## Autora
+
+Jaqueline Demetrio Teixeira
+
+Análise e Desenvolvimento de Sistemas — ULBRA Torres
+
+Projeto acadêmico — 2026/2.
